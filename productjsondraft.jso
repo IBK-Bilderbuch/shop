@@ -1,4 +1,315 @@
- { "id": 111,
+{
+  "id": 222,
+  "name": "Fitness pour drôles d'oiseaux",
+  "preis": "12.90",
+  "beschreibung": "Après son titre Yoga pour coincés des plumes, l'autrice-illustratrice à succès Marion Deuchars emmène Bob, son célèbre oiseau bien-aimé, dans une série d'entraînements quotidiens qui se concentrent sur différentes parties du corps.\n\nLe cadeau idéal pour tous ceux qui préfèrent être charmés (et non dirigés) pour faire de l'exercice. \n\nDites adieu à la peur de l'entraînement et offrez-vous une douce remise en forme avec le sourire grâce aux connaissances et techniques transmises avec humour et bienveillance par l'autrice.\n\n",
+
+  "bilder": [
+    "images/bobtheartist/fitnesspourdroles.webp"
+  ],
+ "kategorie": ["kinder",   "ab3", "Bob der Künstler", "Marion Deuchars", "Französischsprachige Bücher" ]
+   },
+
+  {
+  "id":2022,
+  "name":"Das Nachtkind (Gebraucht - wie neu)",
+  "preis": "14.00",
+  "beschreibung": "Eines Abends besucht das Nachtkind die Katze. Die freut sich sehr, denn sie hat Angst allein in der Dunkelheit. So wird der Besuch eine lieb gewonnene Gewohnheit, bis das Nachtkind entdeckt wird. Woher kommt es, und was will es hier? Erschrocken läuft es davon. Trotzdem finden die beiden wieder zueinander, gemeinsam ist es einfach schöner.\n\n Über den Autor \n Armin Kaster las als Junge Weltliteratur, die er nicht verstand, und wünschte sich dennoch Schriftsteller zu werden. Nach exotischen Ausflügen in den Groß- und Außenhandel sowie die Wirtschaftswissenschaft, bog er ab zur Pädagogik und danach zur Kunst. Jetzt arbeitet er als freier Autor und Künstler und lebt mit seiner Familie in Düsseldorf. Seit Jahren führt er literarisch-künstlerische Projekte mit Kindern und Jugendlichen im In- und Ausland durch. Dabei begeistern ihn vor allem die originellen Lebenswelten junger Menschen, die er am liebsten in Geschichten verwandelt.\n\n",
+     
+"bilder": [
+    "images/freundschaft/nachtkind.webp"
+],
+  "kategorie": ["Deutschsprachige Bücher",  "Familie und Freunde", "ab4", "Sabine Rufener", "Armin Kaster",  "Gebrauchte Bücher" ],
+  "leseprobe_pdf": "nachtkind.pdf"
+
+   },
+ 
+  { "id": 2021,
+    "name": "Ich bin wie der Fluss (Gebraucht - wie neu)",
+    "preis": "14.00",
+    "beschreibung": "Außergewöhnliche Geschichte eines Jungen, der es schafft, sich aus seiner Isolation zu befreien - brillant illustriert. Für Kinder und Erwachsene. \n\n Ein Junge, der stottert. Er fühlt sich nicht in der Lage, so zu kommunizieren, wie er es möchte. Denn die Worte bleiben stecken. Seine Tage sind meist ganz still und in der Schule hofft er, dass er nichts sagen muss. Erst als sein Vater ihn mit zum Fluss nimmt und ihm vor Augen führt, dass seine Sprache wie das Wasser ist, sprudelnd, aufwühlend, wirbelnd, herabstürzend, findet er seine Stimme wieder. Und seinen Mut.\n\n",
+   
+    "bilder": [
+      "images/ssmith/ichbinwiederfluss.webp",
+      "images/ssmith/ichbinwiederfluss1.webp",
+      "images/ssmith/ichbinwiederfluss2.webp",
+      "images/ssmith/ichbinwiederfluss3.webp"
+],
+    "kategorie":["kinder", "ab5", "Dazugehören und Anderssein", "Deutschsprachige Bücher", "Sydney Smith", "Jordan Scott",  "Gebrauchte Bücher" ]
+  },
+ 
+  {
+  "id": 2020,
+  "name": "Der geheimnisvolle Koffer von Herrn Benjamin (Gebraucht - wie neu)",
+  "preis": "12.00",
+  "beschreibung": "Herr Benjamin ist ein Philosoph mit ungewöhnlichen Ideen. Doch eines Tages entscheidet man in seinem Land, dass ungewöhnliche Ideen nicht erwünscht sind. Er muss fliehen und nimmt einen schweren Koffer mit auf seinen Weg. Niemand weiß, was in dem Koffer ist. Leider gelingt Herrn Benjamin die Flucht nicht. Er verschwindet spurlos und mit ihm der Koffer. Aber das Mysterium um den Koffer bleibt bestehen. Es muss etwas ganz Besonderes in ihm gewesen sein.Ein packendes Bilderbuchdebüt einer vielversprechenden Künstlerin zum Thema Flucht.\n\n",
+  "bilder": [
+    "images/anderssein/dergeheimnisvollekoffervonherrnbenjamin.webp"
+      ],
+  "kategorie": ["Deutschsprachige Bücher", "Dazugehören und Anderssein", "Flucht",  "ab4", "Pei-Yu Chang",  "Gebrauchte Bücher" ],
+  "leseprobe_url": "https://www.book2look.com/book/xpgVxzZGrx"
+},
+
+ {
+  "id":2019,
+  "name": "... 6, 7, 8 Gute Nacht (Gebraucht - sehr guter Zustand)",
+  "preis": "15.00",
+  "bilder": [
+    "images/zahlenundbuchschtaben/gutenacht.webp"
+      ],
+  "beschreibung": "Wenn Elefanten wie Schmetterlinge in die Lüfte steigen und das Wildschwein Margareth im Rüschenrock spazieren geht, wenn wilde, freie Seejungfrauen sich Donald Duck anschauen und Fischer-Fritz mit Einrad-Fischen um die Wette schwimmt, dann sind wir dort, wo Schlüsselbein und Schlüsselblume Freunde sind, an einem  besonderen Ort. \n\nEs gibt viele Arten, Gute Nacht zu sagen. Mit Michael Rohers phantasievollen Bildern und verspielten Reimen macht das Schlafengehen Spaß. Die liebevoll detaillierten Zeichnungen laden wunderbar zum Weiterträumen ein, zum Erfinden, Verdrehen und Staunen.\n\n",  
+  "leseprobe_url": "https://blickinsbuch.net/go.php?id=9322941228&ean=9783902373915",
+  "kategorie": ["kinder",  "ab4", "Zahlen und Alphabet", "Deutschsprachige Bücher", "Michael Roher",  "Gebrauchte Bücher" ]
+
+   },
+ 
+
+  {
+  "id": 2018,
+  "name": "Fast wie Freunde (Gebraucht - wie neu)",
+  "preis": "19.00",
+  "beschreibung":"Die kleine Sophie lebt in einer nicht ungewöhnlichen Stadt. Die Nachbarn sagen sich freundlich 'Hallo', die Kinder spielen zusammen – alles scheint ganz in Ordnung zu sein und doch ist irgendetwas anders. Sophie fällt alles schwer, schwerer scheinbar als den anderen.\n\nDoch keiner schaut so genau hin, keinen scheint es wirklich zu interessieren, obwohl es vielen ähnlich geht.\nErst als Sophie eines Tages beschließt, dass es so nicht weiter gehen kann und sie sich ihren Dämonen stellt, wird aus dem kleinen Monster in ihr ein hilfreicher und schützender Begleiter. Sophie kann seine Existenz endlich akzeptieren und in dem Moment werden die beiden Fast wie Freunde.\n\nIn wunderschön melancholischen Bildern beschreibt Mirjam Zels Sophies Umgang mit der Angst und zeigt, dass dessen Beherrschung nur durch uns selbst  gelingen kann.\n\nGewinner der Serafina 2017\nGerman Design Award Winner 2018\n\n",
+  "bilder": [
+    "images/fastwiefreunde/fastwiefreunde.webp",
+    "images/fastwiefreunde/fastwiefreunde1.webp",
+    "images/fastwiefreunde/fastwiefreunde2.webp",
+    "images/fastwiefreunde/fastwiefreunde3.webp"
+
+  ],
+  "kategorie":[ "Angst", "Mut oder Angst?!", "Deutschsprachige Bücher", "Mirjam Zels",  "Gebrauchte Bücher" ],
+  "leseprobe_url": "https://www.book2look.de/book/oHa9zsB6kZ"
+},
+
+  
+{
+  "id": 2017,
+  "name": "Bob´s Blue Period (Gebraucht - wie neu)",
+  "preis": "15.00",
+  "beschreibung": "Bob the bird loves to paint pictures with his best friend Bat. But one day Bat goes away and Bob is sad. He tries to paint, but everything he paints is blue! Can his friends help him to find his bright colours again?\n\n",
+ "bilder": [
+    "images/bobtheartist/bobblueperiod.webp"
+  ],
+ "kategorie": ["kinder",   "ab3", "Bob der Künstler", "Kunst und Künstlerdasein", "Englischsprachige Bücher",  "Gebrauchte Bücher" ]
+},
+
+   
+  {
+  "id": 2016,
+  "name": "Bob the Artist (Gebraucht - wie neu)",
+  "preis": "12.00",
+  "beschreibung": "Bob the bird is just like all his friends, apart from his skinny legs. When Bob is teased, he decides to try and change himself to fit in. But little does he know where all his efforts will lead him... \nAn affirming picture book for age 3+ about the power of art and of being confident enough to be yourself. \n\nAuthor of the best-selling Let's Make Some Great Art series, Marion Deuchars has a globally recognisable illustration style. Her hand-lettering and illustrations have been used on advertising campaigns from Samsung to HP, and her books have won six awards for design and illustration. She is a member of the Alliance Graphique Internationale.\n\n",
+  "bilder": [
+    "images/bobtheartist/bobtheartist.webp"
+  ],
+ "kategorie": ["kinder",   "ab3", "Bob der Künstler", "Kunst und Künstlerdasein",  "Englischsprachige Bücher" ,  "Gebrauchte Bücher"]
+},
+   
+   
+   { "id": 2015,
+    "name": "Tauchsommer (Gebraucht - wie neu)",
+    "preis": "15.00",   
+    "beschreibung": "Eines Tages ist Zoes Vater verschwunden. Sie erfährt, dass er krank geworden ist und für längere Zeit in eine psychiatrische Klinik muss. Sie besucht ihn mit ihrer Mutter, aber bald sagt er, dass er keine Besuche vertragen kann und allein sein muss. Zoe kommt trotzdem, und während sie darauf wartet, dass es ihrem Vater besser geht, lernt sie die Schwimmerin Sabina kennen, die ihre Freundin wird. Tauchsommer nimmt die Position eines Kindes ein und erzählt aus dieser Perspektive die Geschichte der verlorenen Lebensfreude des Vaters und der eigenen Sehnsucht nach Nähe. Gleichzeitig handelt der Text von der Kraft des Traums und der Fantasie. Die Themenwelten Depression und Mentale Gesundheit werden empathisch, angemessen und gleichzeitig mit Humor behandelt. \n\nSara Stridsberg ist eine gefeierte Autorin und Dramatikerin. Dyksommar (Tauchsommer) stand auf der Shortlist für den renommierten August-Preis. Sie erhielt den Literaturpreis des Nordischen Rates und war für den Man Booker Prize nominiert. Sara Lundberg wurde in den USA und in Stockholm ausgebildet. Sie ist sowohl als Illustratorin als auch als Autorin von Kinderbüchern angesehen und wurde für ihre Werke für den Literaturpreis des Nordischen Rates nominiert und hat mehrmals den August-Preis gewonnen. Lukas Dettwiler hat nordische Philologie studiert und lebt in der Schweiz.\n\n",
+    
+    "bilder": [
+      "images/dervogelinmir/tauchsommer.webp",
+      "images/dervogelinmir/tauchsommer1.webp",
+      "images/dervogelinmir/tauchsommer2.webp",
+      "images/dervogelinmir/tauchsommer3.webp"
+],
+  "kategorie":["Kinder", "ab5", "Familie und Freunde", "Deutschsprachige Bücher",  "Sara Lundberg",  "Gebrauchte Bücher"]
+  }, 
+   
+   {
+  "id": 2014,
+  "name":"Madeleine und der Angler (Gebraucht - wie neu)",
+  "preis": "15.00",   
+  "beschreibung": "Wenn Tante Charlotte in die große Kirche geht, nimmt sie Madeleine mit. Während die Tante in der Kapelle sitzt, schaut sich das Mädchen alles genau an und dann treffen sich die beiden wieder. An diesem Tag lässt Tante Charlotte auf sich warten. Madeleine spaziert hinaus ins Freie und zum Fluss hinunter, weil das Sonnenlicht so schön am Wasser glitzert und dort die Angler sitzen.Sie erfüllt sich einen lang gehegten Herzenswunsch und traut sich zu fragen, ob sie auch einmal eine Angel ins Wasser halten darf. Das genießt sie sehr, bis ein Junge sie in ein Gespräch verwickelt: Ob sie ihm den gefangenen Fisch schenken würde? Und ob sie den Fisch auch selbst töten könne? Daran hatte Madeleine noch gar nicht gedacht ... Sie gibt die Angel lieber wieder zurück und ist froh, als Tante Charlotte sie findet.  \n\n Mira Lobe wurde am 17. September 1913 in Görlitz in Schlesien geboren. Dass sie Talent zum Schreiben hatte, zeigte sich schon an ihren Schulaufsätzen. Sie wollte studieren und Journalistin werden, was ihr als Jüdin im nationalsozialistischen Deutschland verwehrt wurde. Daher lernte sie Maschinenstrickerin an der Berliner Modeschule. 1936 flüchtete sie nach Palästina. Dort heiratete sie den Schauspieler Friedrich Lobe, mit dem sie zwei Kinder hatte. Ab 1950 lebte sie in Wien, wo sie am 6. Februar 1995 starb. Mira Lobe hat fast 100 Kinder- und Jugendbücher geschrieben, für viele von ihnen hat sie Preise und Auszeichnungen erhalten. Zu ihren bekanntesten Werken gehören Das kleine Ich bin ich (1972), Valerie und die Gute-Nacht-Schaukel (1981), Die Geggis (1985) und Die Omama im Apfelbaum (1965). \n\n Sabine Rufener wurde 1972 in Bern in der Schweiz geboren. Schon als Kind schrieb und illustrierte sie leidenschaftlich gerne Geschichten. Nach dem Gymnasium besuchte sie unter anderem eine Fotoschule, arbeitete im Theater und gründete eine Familie, bevor sie schließlich Illustration an der Schule für Kunst und Design Zürich SKDZ studierte. Sie experimentiert gerne mit verschiedensten Drucktechniken, Collage, Frottage, aber auch mit Farbstiften und Tusche. Ihr erstes Bilderbuch wurde für den Serafina-Preis für Illustration nominiert. Sabine Rufener lebt als freie Illustratorin mit ihrer Familie und ihren Hühnern in Basel.\n\n",
+  "bilder": [
+    "images/madeleine/madeleine.webp",
+    "images/madeleine/madeleine1.webp",
+    "images/madeleine/madeleine2.webp"
+  ],
+  "kategorie": [ "kinder",  "ab5",   "Wichtige Fragen", "Deutschsprachige Bücher", "Sabine Rufener",  "Gebrauchte Bücher" ],
+  "leseprobe_pdf": "madeleine.pdf"
+},
+
+    {
+  "id": 2013,
+  "name":"Hübsch! (Gebraucht - sehr guter Zustand)",
+  "preis": "14.00",   
+  "beschreibung": "Die Hexe ist sehr aufgeregt, weil sie ein Rendezvous mit dem Oger hat. Lange überlegt sie, welches Kleid sie anziehen soll, um richtig hübsch zu sein. Auf dem Weg zum Treffpunkt begegnet sie nacheinander dem Eichhörnchen, dem Kaninchen, dem Fuchs und der Maus. Jedes der Tiere bemängelt etwas an der Hexe und sie zaubert sich Schritt für Schritt ein anderes Aussehen. Als sie schließlich beim Oger ankommt, ist sie so verändert, dass er sie gar nicht erkennt und sie davonjagt.Die Hexe sieht sich im Spiegel und ist entsetzt: Sie ist ja gar nicht mehr sie selbst! Schnell zaubert sie wieder alles zurück und lädt den Oger zum Abendessen ein. Bekanntlich sind Hexen aber nicht zimperlich und so rächt sie sich fürchterlich an ihren Ratgebern.<br><br> Canizales wurde in Kolumbien geboren. Er studierte Kunst in seiner Heimatstadt Cali besuchte nach seinem Abschluss den Master-Studiengang für Animation an der Universität der Balearen. Seitdem lebt Canizales in Palma de Mallorca, wo er sich ausschließlich seiner großen Leidenschaft widmet: der Illustration.\n\n",
+  "bilder": [
+    "images/canizales/huebsch.webp",
+    "images/canizales/huebsch1.webp",
+    "images/canizales/huebsch2.webp",
+    "images/canizales/huebsch3.webp"
+   ],
+  "kategorie": [ "kinder",   "ab4", "Dazugehören und Anderssein", "Deutschsprachige Bücher", "Canizales", "Gebrauchte Bücher"  ],
+  "leseprobe_pdf": "huebsch.pdf"
+  },
+
+   
+
+
+  {
+  "id": 2011,
+  "name":"Marthas Reise (Gebraucht - sehr guter Zustand)",
+  "preis": "16.00",   
+  "beschreibung": "Martha sitzt im Zug und denkt nach. Über das Leben, übr Menschen, über die Fragen, die plötzlich auftauchen. Wo sind unsere Wurzeln und beleiben sie immer ein Teil von uns?  Welche Farben hat das Leben? Was sind Träume? Wieso bekommen Künstler Applaus, Bauarbeiter aber nicht? \n\n Im Zug begegnen ihr die unterschiedlichsten Menschen und Schicksale - ein Cellospieler, gefolgt von einem Bauarbeiter schlängeln sich durch ihr Abteil. Und eine Dame, die an einem langen Schal strickt, setzt sich ihr gegenüber. Wunderschöne Lasercuts illustrieren die Reise, an deren Ende Martha von ihrem Vater sehnsuchtsvoll erwartet wird. \n\n Ein potisches Bilderbuch über das Leben, das Nachdenken und über das Unterwegssein.Eine Reise eines kleinen Mädchens mit wunderschönen Lasercuts und Illustrationen von Mehrdad Zaeri.\n\n",
+     "bilder": [
+    "images/zaeri/marthasreise.webp"
+      ],
+  "kategorie": ["kinder",  "ab6",  "Gefühle", "Wichtige Fragen", "Deutschsprachige Bücher", "Mehrdad Zaeri", "Gebrauchte Bücher" ],
+  "leseprobe_url": "https://www.blickinsbuch.net/go.php?id=9322941228&ean=9783957281852"
+   },
+  
+  { "id": 2010,
+    "name": "Ein Blatt im Wind (Gebraucht - sehr guter Zustand)",
+    "preis": "11.00",
+    "beschreibung": "Eine Zeitung zerstreut sich in alle Winde und jedes einzelne Blatt bereichert seinen Finder. Eine wunderbare Hommage an das gedruckte Wort.\n\n Täglich werden tausende von Zeitungen gedruckt. Alle werden gekauft und gelesen, bis auf eine, deren einzelne Blätter der Wind mit sich fortträgt und die so, den unterschiedlichsten Menschen nützlich wird. Der alten Dame hilft ein Blatt den Spiegel zu putzen, um sich wieder klarer zu sehen und der Mann mit Hut erhält dank dem letzten Blatt eine Nachricht, auf die er schon lange gewartet hat und die ihn glücklich macht. José Sanabria verzaubert mit seinem ureigenen Stil und entführt den Betrachter in seine liebevoll kreierten Bildwelten.\n\n",
+     "bilder": [
+      "images/zahlenundbuchschtaben/blattimwind.webp"
+    ],
+    "kategorie":["kinder", "ab5", "Wortlust und Zeichenfreude", "Deutschsprachige Bücher", "José Sanabria", "María Laura Díaz Domínguez", "Gebrauchte Bücher"],
+    "leseprobe_url": "https://www.book2look.com/book/QAD1LuF72x"
+  },
+
+
+  {
+  "id": 2009,
+  "name": "Zwei, die sich lieben (Gebraucht - sehr guter Zustand)",
+  "preis": "11.00",
+  "beschreibung": "Was Liebe ist, ist schwer zu sagen. Nur soviel scheint klar: irgendwas mit Küssen und so. Zwei, die sich lieben jedenfalls ist ein kleines Buch für alle, die sich ihre Gedanken machen über die Liebe. Darüber, wer wen küssen will und darf und sogar soll. Über das Davor und das Danach. Das Sehnen, das Finden, Genießen und Abschied nehmen.\n\n",
+  "bilder": [
+    "images/zweilieben/zweilieben.webp"
+  ],
+  "kategorie": [ "kinder",  "ab6", "Gefühle", "Kinder und Gefühle", "Deutschsprachige Bücher", "Wolf Erlbruch", "Gebrauchte Bücher"]
+},
+
+
+   {
+  "id": 2008,
+  "name": "Der Vogel in mir fliegt, wohin er will (Gebraucht - wie neu)",
+  "preis": "10.00",
+ "beschreibung": "Berta wächst zu Beginn des 20. Jahrhunderts im ländlichen Norden Schwedens auf. Alles in ihr sträubt sich gegen ein vorherbestimmtes Leben auf dem Bauernhof. Frei will sie sein wie ein Vogel und studieren, was sie liebt: die Malerei. Doch ihr Vater ist dagegen und ihre Mutter, die sie versteht und unterstützt, stirbt. Berta fühlt tief in sich eine starke Kraft, die sie handeln lässt. ‚Der Vogel in mir fliegt, wohin er will‘ ist ein Buch über Trauer, Sehnsucht, Kompromisslosigkeit und die Kraft der Fantasie, die alles verändern kann – basierend auf dem Leben der schwedischen Malerin Berta Hansson.\n\n",
+      
+
+"bilder": [
+    "images/dervogelinmir/dervogelinmir.webp",
+    "images/dervogelinmir/dervogelinmir1.webp",
+    "images/dervogelinmir/dervogelinmir2.webp",
+    "images/dervogelinmir/dervogelinmir3.webp",
+    "images/dervogelinmir/dervogelinmir4.webp",
+    "images/dervogelinmir/dervogelinmir5.webp",
+    "images/dervogelinmir/dervogelinmir6.webp",
+    "images/dervogelinmir/dervogelinmir7.webp"
+  ],
+  "kategorie": ["kinder",  "ab10",   "Kunst und Künstlerdasein", "Deutschsprachige Bücher", "Sara Lundberg", "Gebrauchte Bücher" ],
+  "leseprobe_url": "https://www.book2look.com//book/WjLI79HvFc&euid=0&ruid=0&refererpath=www.moritzverlag.de&isbnformat=hardcover&bookisbn=9783895654640&dct=0&biblettype=double&clickedby=lk&bibloc=0"
+},
+  
+{
+  "id":2007,
+  "name":"Vögel der Nacht (Gebraucht - sehr guter Zustand)",
+  "preis": "15.00",
+  "beschreibung": "Eine hinreißende Bordsteinschwalbe preist lispelnd ihre Liebesdienste an, ein depressiver Laufvogel rennt vor sich selbst und seinem Kummer davon, eine zum Platzen angespannte Nachtwachtel ergeht sich in grimmigen Tiraden und sehnt sich doch nur nach ein bisschen Anerkennung …\n\nSchonungslos, aber auch hintergründig, humorvoll und zart erzählt Katharina Günther-Keßler. Es sind die Geschichten von acht allzu menschlichen 'Vögeln der Nacht', ihren Abgründen, ihren Nöten und ihren Eitelkeiten.\n\nGemeinsam ist diesen schrägen Tieren vor allem eines: dass sie die Bühne der Großstadt erst nach Sonnenuntergang betreten, wo sie im Schutze der Dunkelheit und in den unerschöpflichen Räumen der Phantasiewelt ihre Geheimnisse und Sehnsüchte offenbaren.\n\n\n\nDie Gedichte und Prosatexte werden durch die poetischen Illustrationen des Bilderkünstlers Mehrdad Zaeri verstärkt.\n\n",
+  "bilder": [
+  "images/gebraucht/voegeldernacht.webp"
+      ],
+  "kategorie": ["Deutschsprachige Bücher", "Für Erwachsene", "Wortlust und Zeichenfreude", "Mehrdad Zaeri", "Katharina Günther-Keßler" ],
+  "leseprobe_url": "https://www.book2look.com/book/gkUjjYhmIn"
+   },
+  
+  {
+  "id":2006,
+  "preis": "15.00",
+  "name":"Milli Hasenfuß (Gebraucht - sehr guter Zustand)",
+  "beschreibung": "Milli Hasenfuß ist ein kleines, ängstliches Tierchen. Panisch und zitternd sucht das kleine Häschen Unterschlupf vor den großen Gefahren, die überall lauern. Milli versteckt sich im Wald, auf den Feldern und sogar in der großen, lauten Stadt. Sie scheint schon aufgegeben zu haben. Doch dann geschieht etwas Wunderbares und Milli muss sich nicht mehr verstecken.\n\nUlrike Möltgens farbintensive Collagen werden durch Michael Stavaričs poetische Worte zu einer lehrreichen und bezaubernden Geschichte zusammengefügt.\n\n",
+   "bilder": [
+     "images/gebraucht/millihasenfuss.webp",
+    "images/gebraucht/millihasenfuss1.webp",
+    "images/gebraucht/millihasenfuss2.webp",
+    "images/gebraucht/millihasenfuss3.webp"
+      ],
+  "kategorie": ["Deutschsprachige Bücher", "ab6", "Mut oder Angst?!", "Ulrike Möltgen","Michael Stavarič", "Gebrauchte Bücher" ],
+  "leseprobe_url": "https://www.book2look.com/book/MaUoXUwp8R"
+   },
+  
+{
+  "id": 2005,
+  "name": "Au clair de la nuit : poèmes (Gebraucht - sehr guter Zustand)",
+    "preis": "8.00",
+  "beschreibung": "'Man sagt, der Mond sei voll, aber womit ist er voll?'\n\n'Au clair de la nuit' ist der zwanzigste Band der renommierten Gedichtsammlung „Pommes Pirates Papillons“, deren Gedichte mittlerweile in zahlreichen Lehrbüchern und Anthologien zu finden sind. Die Gedichte in „Im Licht der Nacht“ sind zart und humorvoll zugleich und kreisen alle um das Thema Mond. Sie werden von den wunderschönen Kompositionen Joanna Concejos begleitet. Jede Seite ist eine wahre Entdeckung.\n\nJanine Teisson schreibt für Kinder, Jugendliche und Erwachsene. Ihre Bücher, die unter anderem bei Syros und Actes Sud erschienen sind, wurden in zahlreiche Sprachen übersetzt. Obwohl sie hauptsächlich Romane verfasst, zeigt sie nun auch ihr Talent für Lyrik.\n\n",
+  
+   "bilder": [
+   "images/gebraucht/auclairdelanuit.webp"
+  ],
+  "kategorie": ["kinder", "Für Erwachsene",  "ab5", "Französischsprachige Bücher",  "Joanna Concejo", "Janine Teisson", "Gebrauchte Bücher"]
+},
+  
+{
+  "id": 2004,
+  "name": "Bilderbuchbrunnen (Gebraucht - sehr guter Zustand)",
+  "preis": "22.00",
+
+  "beschreibung": "Binette Schroeder, eine Künstlerin zwischen Fantastik und Wirklichkeit. Sie zählt zu den Ikonen deutscher Illustrationskunst und ist dem NordSüd Verlag seit ihren Anfängen verbunden. Binette Schroeder ist eine Meisterin ihres Fachs und wurde mehrfach ausgezeichnet. Unter anderem mit dem Sonderpreis des Deutschen Jugendliteraturpreises. Zu ihrem 80. Geburtstag erscheint nun ein Sammelband mit allen Bilderbüchern für Kinder aus fünf Jahrzehnten. Eine Sammlung mit den schönsten und beliebtesten Bilderbüchern von Binette Schroeder. \n\n Lupinchen, Laura, der Froschkönig, Florian und Traktor Max, Ratatatam, Krokodil, Krokodil, zebby, Tuffa, Ritter Rüstig und Ritter rostig, Der Zauberling\n\n",
+ "bilder": [
+   "images/klassiker/binettebilderbuchbrunnen.webp"
+  ],
+  "kategorie": ["kinder",  "ab5", "Klassiker", "Deutschsprachige Bücher",  "Binette Schroeder" , "Gebrauchte Bücher"],
+  "leseprobe_url": "https://www.book2look.com/book/ksEGMEyeGR"
+},
+
+{
+  "id": 2003,
+  "name":"Wildmohnfrau (Gebraucht - sehr guter Zustand)",
+   "preis": "15.00",
+  "beschreibung": "Als Mias Mutter eines Morgens die Zeitung aufschlägt, stößt sie auf eine Kontaktanzeige, die das Leben ihrer kleinen Familie auf den Kopf stellen wird. Ohne zu zögern, beschließt sie, den Vater ihres Kindes zu verlassen und sich mit ihrer fünfjährigen Tochter auf den Weg ins Ungewisse zu machen. Was für die lebenshungrige Mutter nach Verheißung und Abenteuer klingt, bedeutet für das Kind vor allem eines: den schmerzhaften Verlust seiner Wurzeln. Immer wieder muss sich Mia an ganz neue Umgebungen anpassen und Vertrautes und Liebgewonnenes zurücklassen; doch neben vielen Ängsten und tiefer Einsamkeit erlebt das Mädchen auch immer wieder Momente flüchtigen Glücks.\n\nDie Autorin Sarah Knausenberger hat jedem Kapitel ihres Romans einen kurzen pflanzenkundlichen Exkurs vorangestellt. So verwebt sie allgemeine wissenschaftliche Erkenntnisse über das Wachstum von Pflanzen mit der individuellen Geschichte eines jungen Mädchens, das unter widrigen äußeren Bedingungen viel zu schnell erwachsen werden muss. Und dem es doch gelingt, dem Leben ein kleines bisschen Verlässlichkeit abzuringen und schließlich seine innere Heimat zu finden. Auf die botanischen Betrachtungen abgestimmt enthält das Buch 14 kleine, in Collagen eingebettete Tuschezeichnungen der Illustratorin Elke Ehninger sowie weitere ganzseitige Collagen, in denen sich die Stimmungen des Buches und dessen vielschichtige Thematik widerspiegeln.\n\n-Nominiert für den Korbinian Paul Maar-Preis 2023.\n\n",
+  "bilder": [
+    "images/Wildmohnfrau/Wildmohnfrau.webp"
+      ],
+  "kategorie": ["Für Erwachsene", "Deutschsprachige Bücher", "Elke Ehninger & Sarah Knausenberger", "Wichtige Fragen", "Gebrauchte Bücher"],
+  "leseprobe_url": "https://www.book2look.de/book/TMZPgs7dNc"
+   },
+
+{
+  "id": 2002,
+  "name": "Die verlorene Seele (Gebraucht - sehr guter Zustand)",
+   "preis": "11.00",
+  "beschreibung": "Ein Mann arbeitet viel und sehr schnell. Da hat seine Seele Mühe, ihm zu folgen, und geht verloren. Ihm bleibt nichts anderes übrig, als auf den Rat seiner Ärztin zu hören: Er muss warten - warten, bis seine Seele wieder bei ihm ist, ihn eingeholt hat. Und das kann eine Weile dauern. Olga Tokarczuk erzählt eine berührende Geschichte über die Kraft der Geduld und der Erinnerung - und über unseren Umgang mit uns selbst. Wie mit einer zweiten Stimme wird der Text von Joanna Concejos geheimnisvollen Bildern untermalt - ein eigenes Universum, das Träume und Phantasien weckt. Die verlorene Seele erhielt u.a. den Bologna Ragazzi Award, den Preis des Internationalen Kuratoriums für das Jugendbuch (IBBY) und steht auf der Empfehlungsliste der Internationalen Jugendbibliothek (The White Ravens).\n\n",
+     
+  "bilder": [
+    "images/Concejo/verloreneseele.webp"
+  ],
+  "kategorie":[ "ab5", "Gefühle", "Wichtige Fragen", "Deutschsprachige Bücher", "Joanna Concejo", "Gebrauchte Bücher" ]
+},
+
+{ "id": 2001,
+    "name": "Ein Fest für den Weihnachtsmann (Gebraucht - sehr guter Zustand)",
+    "preis": "10.99",
+    "beschreibung": "Weihnachten durch die Augen seiner berühmtesten Figur erleben: Wie feiert der Weihnachtsmann eigentlich Weihnachten?\nJahr für Jahr bringt der Weihnachtsmann Freude in die Herzen der Menschen. Dieses Jahr wollen seine treuen Elfen ihm selbst die Magie von Weihnachten schenken! Gesagt, getan: Mit einem prächtigen Baum, köstlichen Leckereien, Geschichten und liebevoll ausgesuchten Geschenken bereiten sie ihm ein unvergessliches Fest – und der Weihnachtsmann erlebt Weihnachten aus einer ganz neuen Perspektive.  Eine besondere Weihnachtsgeschichte für Kinder ab 4 Jahren\n",  
+    "bilder": [
+      "images/ssmith/einfestfuerweihnachtsmann.webp",
+      "images/ssmith/einfestfuerweihnachtsmann1.webp",
+      "images/ssmith/einfestfuerweihnachtsmann2.webp",
+      "images/ssmith/einfestfuerweihnachtsmann3.webp"
+],
+    "kategorie":["kinder", "ab4", "Weihnachten", "Feiertage", "Deutschsprachige Bücher", "Sydney Smith", "Mac Barnett", "Bernadette Ott", "Gebrauchte Bücher"]
+  },
+
+
+
+
+
+
+
+
+
+
+
+
+
+{ "id": 111,
     "name": "Das Stundenbuch des Jacominus Gainsborough",
     "ean": "9783458178385",
     "beschreibung": "Ein Leben in Bildern – das Stundenbuch des Jacominus Gainsborough\n\nJacominus Gainsborough träumt sich zum Mond, geht an Bord eines großen Schiffs, verliebt sich, verliert, erinnert – und findet wieder. Er lebt still und laut, voller Fragen, voller Augenblicke. Kein außergewöhnliches Leben. Und doch ein ganz besonderes.\n\nRébecca Dautremer erzählt in ihrem kunstvoll illustrierten Buch von den kostbaren Momenten des Daseins – von Aufbruch, Abschied, Nähe und Neubeginn. Mit feinem Gespür öffnet sie einen Raum für das, was uns alle bewegt: das Leben selbst.\n\nWas ein Stundenbuch ist?\nVielleicht ein stiller Begleiter.\nVielleicht die Summe vieler kleiner Augenblicke.\nVielleicht einfach: ein Leben.\n\nEin Blatt im Wind. Ein leiser Regen. Das Zurückweichen der Flut.\nEin Purzelbaum. Ein letzter Gruß am Kai. Ein Wiedersehen im Garten.\nEin Picknick im Gras. Kinderlachen. Ein neuer Schatten unter dem Mandelbaum.\n\nAll das.\nEin Leben.",
