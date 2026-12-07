@@ -299,11 +299,47 @@
   },
 
  
+{ 
+    "id": 236,
+    "name": "Nichts wie weg",
+    "ean": "9783968430706",
+    "beschreibung": "Eine Welt, in der alle unzufrieden sind: zu viel Verkehr, zu viel Trubel, zu viel Verwaltung, zu viel von allem. Das Telefon des Bürgermeisters steht niemals still, weil er ständig nur Beschwerden bekommt. Doch eines Tages landet ein rotes Raumschiff in der Stadt. Viele Tiere steigen ein, voller Hoffnung auf eine Zukunft, in der neue Technologien ihr Leben leichter machen könnten. Aber zur großen Überraschung aller bringt das Raumschiff sie auf einen Planeten, der von saftigen, grünen Wäldern bewachsen ist. Ein Bilderbuch, das uns daran erinnert, dass wir vielleicht schon alles haben, was wir brauchen – und zwar hier auf der Erde.",
+ "bilder": [
+      "images/wichtigefragen/nichtswieweg.jpeg"
+    ],
+    "kategorie":["Deutschsprachige Bücher", "Neuerscheinungen", "Wichtige Fragen", "Amin Hassanzadeh Sharif"]
+},
+
+{ 
+    "id": 235,
+    "name": "Das stille Rot",
+    "ean": "9783910549159",
+    "beschreibung": "Das stille Rot stellt die vertrauten Motive des Märchens auf den Kopf: Bedrohung wird zu Fürsorge, Angst zu Vertrauen. Ein zartes Bilderbuch über die Kraft von Geborgenheit und Liebe – mit ausdrucksstarken Bildern in leuchtendem Rot und tiefem Blau.",
+  
+ "bilder": [
+      "images/wichtigefragen/dasstillerot.webp",
+      "images/wichtigefragen/dasstillerot1.webp",
+      "images/wichtigefragen/dasstillerot2.webp",
+      "images/wichtigefragen/dasstillerot3.webp",
+      "images/wichtigefragen/dasstillerot4.webp",
+      "images/wichtigefragen/dasstillerot5.webp"
+   
+    ],
+    "kategorie":["Deutschsprachige Bücher", "Neuerscheinungen", "Mathieu Pierloot", "Giulia Vetri" ]
+},
+ 
 
 
-
-
-
+{ 
+    "id": 234,
+    "name": "Der blaue Baum",
+    "ean": "9783968430713",
+    "beschreibung": "Es war einmal ein riesiger blauer Baum mitten in einer Stadt. Er war so groß, dass seine Äste die Häuser überragten. Alle liebten ihn – außer dem König, der neidisch auf ihn war. So befahl er eines Tages, den Baum zu fällen. Aber die abgeschnittenen Äste, die in den Häusern zurückblieben, wuchsen weiter ... Eine kraftvolle Geschichte über die Grenzen der Macht und die Ununterdrückbarkeit der Freiheit.",
+  "bilder": [
+      "images/wichtigefragen/derblauebaum.jpeg"
+    ],
+    "kategorie":["Deutschsprachige Bücher","ab4", "Neuerscheinungen", "Wichtige Fragen", "Amin Hassanzadeh Sharif"]
+},
  
  
 { 
