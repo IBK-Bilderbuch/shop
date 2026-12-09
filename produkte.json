@@ -299,6 +299,18 @@
   },
   
 { 
+    "id": 238,
+    "name": "Auwei! Ein Ei!",
+    "ean": "9783967047912",
+    "beschreibung": "Ganz allein liegt ein Ei am Strand, bis ein Kiebitz es entdeckt. Wem gehört es nur? Vögel aus aller Welt kommen zusammen, um das Rätsel zu lösen. Denn eines ist allen klar: Das Ei muss zurück ins Nest! Mit rhythmischen, humorvollen Reimen und farbenfrohen Collagen erzählt Auwei! Ein Ei! eine warmherzige Geschichte über Freundschaft, Zusammenhalt und das Überwinden von Vorurteilen. Ein Bilderbuch, das Lust macht auf Sprache und gemeinsames Entdecken.",
+    "bilder": [
+      "images/anderssein/auweieinei.webp"
+    ],
+    "kategorie":["Deutschsprachige Bücher","ab3", "Neuerscheinungen", "Dazugehören und Anderssein", "Lena Mühlemann"]
+},
+
+
+{ 
     "id": 237,
     "name": "Shibu. Kleiner Kater, große Gefühle",
     "ean": "9783775763509",
