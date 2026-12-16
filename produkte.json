@@ -298,8 +298,51 @@
 ],
     "kategorie":["kinder", "ab4", "Weihnachten", "Feiertage", "Deutschsprachige Bücher", "Sydney Smith", "Mac Barnett", "Bernadette Ott", "Gebrauchte Bücher"]
   },
+
+
+
+
+  { 
+    "id": 240,
+    "name": "Die Engel von Paul Klee. Immerwährender Kalender",
+    "ean": "9783832169503",
+    "beschreibung": "Die bekanntesten und schönsten Engelmotive von Paul Klee. \n\n Klees Engel sind keck, haben Humor oder sind auch mal vergesslich. Sie sind Werdende, Wesen des Übergangs, aber auch wachsame und schützende Engel. Und so findet sich hier sowohl für fröhliche als auch für traurige Momente ein passender Engel. Doch nicht nur als persönliche Briefbotschaft, auch aufgestellt – zu Hause oder im Büro – sind sie berührende Begleiter. \n\n Die hochwertige Box mit 16 Klappkarten und Briefumschlägen mit farbiger Innenseite ist die ideale Auswahl zum Selbernutzen und Verschenken!\n\n",
+    "bilder": [
+      "images/postkartenundkalender/kleepostkarte.webp"
+    ],
+    "kategorie":["Deutschsprachige Bücher", "Postkarten und Kalender", "Kunst und Künstlerdasein", "Paul Klee"]
+},
+
+
+  { 
+    "id": 239,
+    "name": "Die Engel von Paul Klee",
+    "ean": "9783832169008",
+    "beschreibung": "Die bekanntesten und schönsten Engelmotive von Paul Klee. \n\n Klees Engel sind keck, haben Humor oder sind auch mal vergesslich. Sie sind Werdende, Wesen des Übergangs, aber auch wachsame und schützende Engel. Und so findet sich hier sowohl für fröhliche als auch für traurige Momente ein passender Engel. Doch nicht nur als persönliche Briefbotschaft, auch aufgestellt – zu Hause oder im Büro – sind sie berührende Begleiter. \n\n Die hochwertige Box mit 16 Klappkarten und Briefumschlägen mit farbiger Innenseite ist die ideale Auswahl zum Selbernutzen und Verschenken!\n\n",
+    "bilder": [
+      "images/postkartenundkalender/kleepostkarte.webp",
+      "images/postkartenundkalender/kleepostkarte1.webp",
+      "images/postkartenundkalender/kleepostkarte2.webp",
+      "images/postkartenundkalender/kleepostkarte3.webp",
+      "images/postkartenundkalender/kleepostkarte4.webp",
+      "images/postkartenundkalender/kleepostkarte5.webp",
+      "images/postkartenundkalender/kleepostkarte6.webp",
+      "images/postkartenundkalender/kleepostkarte7.webp",
+      "images/postkartenundkalender/kleepostkarte8.webp",
+      "images/postkartenundkalender/kleepostkarte9.webp"
+    ],
+    "kategorie":["Deutschsprachige Bücher", "Postkarten und Kalender", "Kunst und Künstlerdasein", "Paul Klee"]
+},
+
+
   
-{ 
+
+
+
+
+
+  
+  { 
     "id": 238,
     "name": "Auwei! Ein Ei!",
     "ean": "9783967047912",
@@ -309,6 +352,7 @@
     ],
     "kategorie":["Deutschsprachige Bücher","ab3", "Neuerscheinungen", "Dazugehören und Anderssein", "Lena Mühlemann"]
 },
+  
 
 
 { 
