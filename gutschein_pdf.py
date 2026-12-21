@@ -7,7 +7,8 @@ Nutzt das Canva-PDF als Vorlage und befüllt:
 
 canva_gutschein.pdf muss neben dieser Datei liegen.
 """
-
+import io, os, base64, logging
+import requests
 import io, os, base64, logging
 from pypdf import PdfReader, PdfWriter
 from reportlab.pdfgen import canvas as rl_canvas
@@ -128,18 +129,14 @@ def send_gutschein_email(
     code: str,
     betrag: float,
     template_path: str = None,
-    sendgrid_api_key: str = None,
+    api_key: str = None,
     sender_email: str = None,
 ):
-    from sendgrid import SendGridAPIClient
-    from sendgrid.helpers.mail import (
-        Mail, Attachment, FileContent, FileName, FileType, Disposition
-    )
-    key    = sendgrid_api_key or os.getenv("SENDGRID_API_KEY")
-    sender = sender_email     or os.getenv("EMAIL_SENDER")
+    key    = api_key      or os.getenv("BREVO_API_KEY")
+    sender = sender_email or os.getenv("EMAIL_SENDER")
 
     if not key or not sender:
-        raise RuntimeError("SendGrid nicht konfiguriert")
+        raise RuntimeError("Brevo nicht konfiguriert")
 
     pdf_bytes = generate_gutschein_pdf(code, betrag, template_path)
     pdf_b64   = base64.b64encode(pdf_bytes).decode()
@@ -178,14 +175,27 @@ def send_gutschein_email(
       </p>
     </div>
     """
-    message = Mail(
-        from_email=sender, to_emails=recipient,
-        subject="Dein Geschenkgutschein von I B K",
-        html_content=html_body,
+
+    payload = {
+        "sender": {"name": "IBK Bilderbuch", "email": sender},
+        "to": [{"email": recipient}],
+        "subject": "Dein Geschenkgutschein von I B K",
+        "htmlContent": html_body,
+        "attachment": [{"name": "IBK-Geschenkgutschein.pdf", "content": pdf_b64}],
+    }
+
+    r = requests.post(
+        "https://api.brevo.com/v3/smtp/email",
+        headers={
+            "api-key": key.strip(),
+            "accept": "application/json",
+            "content-type": "application/json",
+        },
+        json=payload,
+        timeout=15,
     )
-    message.attachment = Attachment(
-        FileContent(pdf_b64), FileName("IBK-Geschenkgutschein.pdf"),
-        FileType("application/pdf"), Disposition("attachment"),
-    )
-    SendGridAPIClient(key).send(message)
+    if not r.ok:
+        logger.error("Brevo Gutschein-Mail Fehler %s: %s", r.status_code, r.text)
+        r.raise_for_status()
+
     logger.info("Gutschein gesendet an %s (Code %s)", recipient, code)
