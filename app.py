@@ -16,8 +16,7 @@ from flask import (
 
 from flask_sqlalchemy import SQLAlchemy
 from flask_wtf.csrf import CSRFProtect
-from sendgrid import SendGridAPIClient
-from sendgrid.helpers.mail import Mail
+
 
 from flask_limiter import Limiter
 from flask_limiter.util import get_remote_address
@@ -99,7 +98,7 @@ walk_and_optimize("static/images")
 
 ADMIN_PASSWORD = os.getenv("FLASK_ADMIN_PASSWORD")
 
-SENDGRID_API_KEY = os.getenv("SENDGRID_API_KEY")
+BREVO_API_KEY = os.getenv("BREVO_API_KEY")
 EMAIL_SENDER = os.getenv("EMAIL_SENDER")
 
 logging.basicConfig(level=logging.INFO)
@@ -2054,40 +2053,41 @@ def submitwiderruf():
 # ============================
 
 
-def send_email(subject, recipient, html, plain_text=None):
-    if not SENDGRID_API_KEY or not EMAIL_SENDER:
-        logger.warning("SendGrid nicht konfiguriert")
-        return
+def send_email(subject, recipient, html, plain_text=None, reply_to=None):
+    if not BREVO_API_KEY or not EMAIL_SENDER:
+        logger.error("Brevo nicht konfiguriert (BREVO_API_KEY/EMAIL_SENDER fehlt)")
+        return False
 
-    message = Mail(
-        from_email=EMAIL_SENDER,
-        to_emails=recipient,
-        subject=subject,
-        html_content=html,
-        plain_text_content=plain_text
-    )
-
-    sg = SendGridAPIClient(SENDGRID_API_KEY)
+    payload = {
+        "sender": {"name": "IBK Bilderbuch", "email": EMAIL_SENDER},
+        "to": [{"email": recipient}],
+        "subject": subject,
+        "htmlContent": html,
+    }
+    if plain_text:
+        payload["textContent"] = plain_text
+    if reply_to:
+        payload["replyTo"] = {"email": reply_to}
 
     try:
-        sg.send(message)
+        r = requests.post(
+            "https://api.brevo.com/v3/smtp/email",
+            headers={
+                "api-key": BREVO_API_KEY.strip(),
+                "accept": "application/json",
+                "content-type": "application/json",
+            },
+            json=payload,
+            timeout=10,
+        )
+        r.raise_for_status()
+        return True
+    except requests.HTTPError as e:
+        logger.error("Brevo Fehler %s: %s", e.response.status_code, e.response.text)
+        return False
     except Exception:
         logger.exception("Email Versand fehlgeschlagen")
-
-
-@app.route("/admin/newsletter")
-def admin_newsletter():
-    if not session.get("admin"):
-        abort(403)
-
-    subscribers = NewsletterSubscriber.query.order_by(
-        NewsletterSubscriber.created_at.desc()
-    ).all()
-
-    return render_template(
-        "admin_newsletter.html",
-        subscribers=subscribers
-    )
+        return False
 
 
 @app.route("/newsletter", methods=["POST"])
