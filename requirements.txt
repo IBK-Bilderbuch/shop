@@ -14,10 +14,6 @@ gunicorn==24.1.1
 
 # Zahlungsintegration (Stripe)
 stripe==14.3.0
-
-# E-Mail Versand
-sendgrid==6.12.5
-
 # HTTP Requests
 requests==2.32.5
 
