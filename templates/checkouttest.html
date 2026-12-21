@@ -87,10 +87,9 @@
         <div id="paypal-button-container" style="margin-top:1em;"></div>
 
         <!-- FIX 2: Doppelklick-Schutz ergänzt -->
-        <button id="rechnung-btn" type="submit" style="display:none;"
-                onclick="this.disabled=true; this.innerText='Wird verarbeitet…';">
-          Jetzt kaufen – auf Rechnung
-        </button>
+       <button id="rechnung-btn" type="submit" formaction="/checkouttest" style="display:none;">
+  Jetzt kaufen – auf Rechnung
+</button>
 
       </form>
     </div>
@@ -106,6 +105,16 @@
 const form = document.getElementById('checkout-form');
 const privacyCheckbox = document.getElementById('privacy-checkbox');
 const requiredFields = form.querySelectorAll('input[required]');
+
+form.addEventListener('submit', function () {
+  const btn = document.getElementById('rechnung-btn');
+  if (btn && btn.style.display !== 'none') {
+    setTimeout(() => {
+      btn.disabled = true;
+      btn.innerText = 'Wird verarbeitet…';
+    }, 0);
+  }
+});
 
 function allFieldsFilled() {
   return Array.from(requiredFields).every(f => {
